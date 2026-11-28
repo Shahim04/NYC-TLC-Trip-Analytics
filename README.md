@@ -43,19 +43,22 @@ The data is a **sample of 1 trip in 500** from the NYC Taxi & Limousine Commissi
 
 - **Design:** single-select year tiles, Top 10 filters, conditional formatting, and a page filter on the Story page
 
-## Files
+## Repository contents
 
 ```
-├── NYC_TLC_Report.pbix       # the Power BI report
-├── NYC_Taxi_Story.pptx       # 5-slide summary for the fleet owner
-└── screenshots/              # report pages
+├── Data/                      # source data (1-in-500 sample)
+├── Screenshots/               # images of the report pages
+├── Lumi_pr.pbix               # the Power BI report
+├── Shahim_analysis_fin.pdf    # summary slides for the fleet owner
+└── README.md
 ```
 
 ## How to use
 
-1. Open the `.pbix` file in Power BI Desktop.
+1. Open `Lumi_pr.pbix` in Power BI Desktop.
 2. On Overview and Places, choose a year with the tiles (the report opens on 2020).
 3. The Story page is filtered to 2020.
+4. For a quick read without Power BI, open `Shahim_analysis_fin.pdf` or look in `Screenshots/`.
 
 ## A note on the sample
 
@@ -69,4 +72,5 @@ Power BI, Power Query, DAX
 
 ## Author
 
-Shahim Al-Rhahleh: Data Analyst. [LinkedIn](#) · [GitHub](#)
+**Shahim Al-Rhahleh**, Data Analyst
+[LinkedIn](https://www.linkedin.com/in/shahim-rhahleh-7b7350288/) · [GitHub](https://github.com/Shahim04)
